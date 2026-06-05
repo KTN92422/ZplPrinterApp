@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/item_gap"
+    app:cardCornerRadius="@dimen/corner_radius"
+    app:cardElevation="@dimen/card_elevation"
+    app:strokeColor="@color/md_theme_light_surface_variant"
+    app:strokeWidth="1dp"
+    android:background="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/card_inner_padding"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/printer_item_min_height">
+
+        <!-- Printer Icon -->
+        <ImageView
+            android:layout_width="@dimen/icon_medium"
+            android:layout_height="@dimen/icon_medium"
+            android:src="@drawable/ic_printer"
+            android:tint="@color/md_theme_light_primary"
+            android:layout_marginEnd="@dimen/default_padding"
+            android:contentDescription="@string/printers" />
+
+        <!-- Printer Info -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginEnd="@dimen/default_padding">
+
+            <!-- Name Row with Badge -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="@dimen/small_padding">
+
+                <!-- Printer Name -->
+                <TextView
+                    android:id="@+id/printer_name"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/printer_name"
+                    android:textSize="@dimen/text_headline"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_on_surface"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+
+                <!-- Default Badge -->
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/default_chip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/default_printer"
+                    android:layout_marginStart="@dimen/small_padding"
+                    app:chipBackgroundColor="@color/md_theme_light_primary"
+                    app:chipIconTint="@color/md_theme_light_on_primary"
+                    app:textStartPadding="@dimen/small_padding"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <!-- MAC Address -->
+            <TextView
+                android:id="@+id/printer_mac"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/mac_address"
+                android:textSize="@dimen/text_label"
+                android:textColor="@color/neutral_gray"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Edit Button -->
+            <ImageButton
+                android:id="@+id/edit_button"
+                android:layout_width="@dimen/touch_target_size"
+                android:layout_height="@dimen/touch_target_size"
+                android:src="@drawable/ic_edit"
+                android:contentDescription="@string/edit"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:scaleType="centerInside"
+                android:tint="@color/md_theme_light_primary" />
+
+            <!-- Delete Button -->
+            <ImageButton
+                android:id="@+id/delete_button"
+                android:layout_width="@dimen/touch_target_size"
+                android:layout_height="@dimen/touch_target_size"
+                android:src="@drawable/ic_delete"
+                android:contentDescription="@string/delete"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:scaleType="centerInside"
+                android:tint="@color/md_theme_light_error" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

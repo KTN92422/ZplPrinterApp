@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_light_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/default_padding">
+
+        <!-- Printers RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/printer_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginBottom="@dimen/default_padding"
+            android:clipToPadding="false"
+            android:paddingBottom="@dimen/default_padding" />
+    </LinearLayout>
+
+    <!-- Empty State -->
+    <LinearLayout
+        android:id="@+id/empty_state"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/default_padding"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="@dimen/icon_extra_large"
+            android:layout_height="@dimen/icon_extra_large"
+            android:src="@drawable/ic_printer"
+            android:tint="@color/neutral_gray"
+            android:layout_marginBottom="@dimen/default_padding" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/no_printers"
+            android:textSize="@dimen/text_headline"
+            android:textStyle="bold"
+            android:textColor="@color/md_theme_light_on_surface"
+            android:layout_marginBottom="@dimen/small_padding" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_first_printer"
+            android:textSize="@dimen/text_body_small"
+            android:textColor="@color/neutral_gray"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/add_printer_fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="@dimen/default_padding"
+        android:src="@drawable/ic_add"
+        app:fabSize="normal" />
+</FrameLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZPL Printer Manager</string>
+
+    <!-- General -->
+    <string name="ok">Tamam</string>
+    <string name="cancel">İptal</string>
+    <string name="save">Kaydet</string>
+    <string name="delete">Sil</string>
+    <string name="edit">Düzenle</string>
+    <string name="back">Geri</string>
+    <string name="error">Hata</string>
+    <string name="success">Başarılı</string>
+    <string name="today">Bugün</string>
+
+    <!-- Navigation -->
+    <string name="print">Yazdır</string>
+    <string name="printers">Yazıcılar</string>
+    <string name="history">Geçmiş</string>
+
+    <!-- Print Fragment -->
+    <string name="print_title">Etiketi Seçin ve Yazdırın</string>
+    <string name="active_printer">Aktif Yazıcı</string>
+    <string name="selected_printer">Seçili Yazıcı</string>
+    <string name="no_printer_selected">Yazıcı Seçilmedi</string>
+    <string name="tap_to_change">Değiştirmek için dokunun</string>
+    <string name="select_label">Etiketi Seçin</string>
+    <string name="print_label">Etiketi Yazdır</string>
+    <string name="printing">Yazdırılıyor...</string>
+    <string name="print_success">Yazdırma başarılı</string>
+    <string name="print_failed">Yazdırma başarısız</string>
+    <string name="no_labels">Etiket Şablonu Yok</string>
+    <string name="setup_label_templates">Yazıcıyı yapılandır ve başlayın</string>
+
+    <!-- Printer Fragment -->
+    <string name="printer_management">Yazıcı Yönetimi</string>
+    <string name="add_printer">Yazıcı Ekle</string>
+    <string name="printer_name">Yazıcı Adı</string>
+    <string name="mac_address">MAC Adresi</string>
+    <string name="default_printer">Varsayılan</string>
+    <string name="no_printers">Kayıtlı yazıcı yok</string>
+    <string name="add_first_printer">İlk yazıcıyı ekleyerek başlayın</string>
+    <string name="add_new_printer">Yeni Yazıcı Ekle</string>
+    <string name="printer_added">Yazıcı eklendi</string>
+    <string name="printer_deleted">Yazıcı silindi</string>
+    <string name="invalid_mac">Geçersiz MAC adresi</string>
+    <string name="enter_printer_name">Yazıcı adını girin</string>
+    <string name="enter_mac_address">MAC adresini girin</string>
+
+    <!-- History Fragment -->
+    <string name="print_history">Yazdırma Geçmişi</string>
+    <string name="search_labels">Etikete göre ara...</string>
+    <string name="all">Tümü</string>
+    <string name="filter_all">Tümü</string>
+    <string name="filter_success">Başarılı</string>
+    <string name="filter_failed">Başarısız</string>
+    <string name="clear_history">Geçmişi Temizle</string>
+    <string name="no_history">Henüz yazdırma geçmişi yok</string>
+    <string name="print_labels_to_start">Başlamak için etiket yazdırın</string>
+    <string name="label_name">Etiket Adı</string>
+    <string name="status">Durum</string>
+    <string name="timestamp">Tarih/Saat</string>
+    <string name="error_message">Hata Mesajı</string>
+
+    <!-- Bluetooth Permissions -->
+    <string name="bluetooth_permission_required">Bluetooth izni gerekli</string>
+    <string name="location_permission_required">Konum izni gerekli</string>
+
+    <!-- Labels -->
+    <string name="product_label">Ürün Etiketi</string>
+    <string name="price_label">Fiyat Etiketi</string>
+    <string name="barcode_label">Barkod Etiketi</string>
+    <string name="shelf_label">Raf Etiketi</string>
+    <string name="shipment_label">Sevkiyat Etiketi</string>
+</resources>

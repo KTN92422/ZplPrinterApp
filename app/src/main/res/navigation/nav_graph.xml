@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/printFragment">
+
+    <fragment
+        android:id="@+id/printFragment"
+        android:name="com.sirket.zplprintmanager.ui.print.PrintFragment"
+        android:label="Etiket &amp; Yazdır" />
+
+    <fragment
+        android:id="@+id/printerListFragment"
+        android:name="com.sirket.zplprintmanager.ui.printer.PrinterListFragment"
+        android:label="Yazıcı Yönetimi">
+
+        <action
+            android:id="@+id/action_printerListFragment_to_bluetoothScanFragment"
+            app:destination="@id/bluetoothScanFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bluetoothScanFragment"
+        android:name="com.sirket.zplprintmanager.ui.printer.BluetoothScanFragment"
+        android:label="Bluetooth Taraması" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.sirket.zplprintmanager.ui.history.HistoryFragment"
+        android:label="Yazdırma Geçmişi">
+
+        <action
+            android:id="@+id/action_historyFragment_to_historyDetailFragment"
+            app:destination="@id/historyDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/historyDetailFragment"
+        android:name="com.sirket.zplprintmanager.ui.history.HistoryDetailFragment"
+        android:label="Detay" />
+</navigation>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Purple Theme - Light -->
+    <color name="md_theme_light_primary">#7C3AED</color>
+    <color name="md_theme_light_on_primary">#FFFFFF</color>
+    <color name="md_theme_light_primary_container">#EDE7FF</color>
+    <color name="md_theme_light_on_primary_container">#240D66</color>
+    <color name="md_theme_light_secondary">#EC4899</color>
+    <color name="md_theme_light_on_secondary">#FFFFFF</color>
+    <color name="md_theme_light_secondary_container">#FFE0ED</color>
+    <color name="md_theme_light_on_secondary_container">#880040</color>
+    <color name="md_theme_light_tertiary">#6D28D9</color>
+    <color name="md_theme_light_on_tertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiary_container">#F3E8FF</color>
+    <color name="md_theme_light_on_tertiary_container">#22005E</color>
+    <color name="md_theme_light_error">#DC2626</color>
+    <color name="md_theme_light_on_error">#FFFFFF</color>
+    <color name="md_theme_light_error_container">#FEE2E2</color>
+    <color name="md_theme_light_on_error_container">#7F1D1D</color>
+    <color name="md_theme_light_background">#F8F7FF</color>
+    <color name="md_theme_light_on_background">#1F1B24</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_on_surface">#1F1B24</color>
+    <color name="md_theme_light_surface_variant">#F3E8FF</color>
+    <color name="md_theme_light_on_surface_variant">#49454E</color>
+
+    <!-- Dark Theme -->
+    <color name="md_theme_dark_primary">#D8BFD8</color>
+    <color name="md_theme_dark_on_primary">#3E1A47</color>
+    <color name="md_theme_dark_primary_container">#5E21B6</color>
+    <color name="md_theme_dark_on_primary_container">#F3E8FF</color>
+    <color name="md_theme_dark_secondary">#FFB3D9</color>
+    <color name="md_theme_dark_on_secondary">#4D0033</color>
+    <color name="md_theme_dark_secondary_container">#C2185B</color>
+    <color name="md_theme_dark_on_secondary_container">#FFE0ED</color>
+    <color name="md_theme_dark_tertiary">#D8BFD8</color>
+    <color name="md_theme_dark_on_tertiary">#380E70</color>
+    <color name="md_theme_dark_tertiary_container">#7C3AED</color>
+    <color name="md_theme_dark_on_tertiary_container">#F3E8FF</color>
+    <color name="md_theme_dark_error">#F87171</color>
+    <color name="md_theme_dark_on_error">#5A0A0A</color>
+    <color name="md_theme_dark_error_container">#991B1B</color>
+    <color name="md_theme_dark_on_error_container">#FEE2E2</color>
+    <color name="md_theme_dark_background">#1F1B24</color>
+    <color name="md_theme_dark_on_background">#E9E0E7</color>
+    <color name="md_theme_dark_surface">#1F1B24</color>
+    <color name="md_theme_dark_on_surface">#E9E0E7</color>
+
+    <!-- Neutral Colors -->
+    <color name="neutral_gray">#9CA3AF</color>
+    <color name="neutral_light_gray">#E5E7EB</color>
+    <color name="neutral_dark_gray">#374151</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#16A34A</color>
+    <color name="error_red">#DC2626</color>
+    <color name="warning_orange">#EA580C</color>
+    <color name="info_blue">#0EA5E9</color>
+</resources>

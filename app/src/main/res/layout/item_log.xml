@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/item_gap"
+    app:cardCornerRadius="@dimen/corner_radius"
+    app:cardElevation="@dimen/card_elevation"
+    app:strokeColor="@color/md_theme_light_surface_variant"
+    app:strokeWidth="1dp"
+    android:background="?attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/card_inner_padding"
+        android:minHeight="@dimen/log_item_min_height"
+        android:gravity="center_vertical">
+
+        <!-- Header: Label Name & Status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="@dimen/medium_padding">
+
+            <!-- Status Icon -->
+            <ImageView
+                android:id="@+id/status_icon"
+                android:layout_width="@dimen/icon_medium"
+                android:layout_height="@dimen/icon_medium"
+                android:scaleType="centerInside"
+                android:layout_marginEnd="@dimen/medium_padding"
+                android:contentDescription="@string/status" />
+
+            <!-- Label Info -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <!-- Label Name -->
+                <TextView
+                    android:id="@+id/label_name_log"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_name"
+                    android:textSize="@dimen/text_headline"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_theme_light_on_surface"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+            </LinearLayout>
+
+            <!-- Status Badge -->
+            <TextView
+                android:id="@+id/status_log"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/success"
+                android:textSize="@dimen/text_label"
+                android:textStyle="bold"
+                android:textColor="@color/success_green"
+                android:layout_marginStart="@dimen/medium_padding" />
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/md_theme_light_surface_variant"
+            android:layout_marginBottom="@dimen/medium_padding" />
+
+        <!-- Timestamp Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- History Icon -->
+            <ImageView
+                android:layout_width="@dimen/icon_small"
+                android:layout_height="@dimen/icon_small"
+                android:src="@drawable/ic_history"
+                android:tint="@color/neutral_gray"
+                android:layout_marginEnd="@dimen/medium_padding"
+                android:contentDescription="@string/timestamp" />
+
+            <!-- Timestamp -->
+            <TextView
+                android:id="@+id/timestamp_log"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/today"
+                android:textSize="@dimen/text_label"
+                android:textColor="@color/neutral_gray" />
+
+            <!-- Arrow Icon -->
+            <ImageView
+                android:layout_width="@dimen/icon_small"
+                android:layout_height="@dimen/icon_small"
+                android:src="@drawable/ic_arrow_right"
+                android:tint="@color/md_theme_light_primary"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/print" />
+        </LinearLayout>
+
+        <!-- Error Message Container -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <!-- Error Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/md_theme_light_surface_variant"
+                android:layout_marginVertical="@dimen/medium_padding" />
+
+            <!-- Error Message -->
+            <TextView
+                android:id="@+id/error_message_log"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Error message here"
+                android:textSize="@dimen/text_body_small"
+                android:textColor="@color/md_theme_light_error"
+                android:background="@color/md_theme_light_error_container"
+                android:padding="@dimen/card_inner_padding"
+                app:cornerRadius="@dimen/corner_radius_small" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

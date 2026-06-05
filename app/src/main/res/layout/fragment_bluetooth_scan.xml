@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/default_padding"
+    android:background="@color/md_theme_light_background">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="@dimen/large_padding">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bluetooth Cihazları"
+            android:textSize="@dimen/text_display"
+            android:textStyle="bold"
+            android:textColor="@color/md_theme_light_on_surface"
+            android:layout_marginBottom="@dimen/small_padding" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Yakınlardaki Zebra yazıcılarını bulun"
+            android:textSize="@dimen/text_body_small"
+            android:textColor="@color/neutral_gray" />
+    </LinearLayout>
+
+    <!-- Scan Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/scan_button"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:text="Cihazları Tara"
+        android:layout_marginBottom="@dimen/default_padding"
+        app:cornerRadius="@dimen/corner_radius"
+        app:icon="@drawable/ic_search" />
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/default_padding" />
+
+    <!-- Devices RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/bluetooth_device_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/default_padding" />
+
+    <!-- Empty State -->
+    <LinearLayout
+        android:id="@+id/empty_state"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="@dimen/icon_extra_large"
+            android:layout_height="@dimen/icon_extra_large"
+            android:src="@drawable/ic_printer"
+            android:tint="@color/neutral_gray"
+            android:layout_marginBottom="@dimen/default_padding" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cihaz Bulunamadı"
+            android:textSize="@dimen/text_headline"
+            android:textStyle="bold"
+            android:textColor="@color/md_theme_light_on_surface"
+            android:layout_marginBottom="@dimen/small_padding" />
+
+        <TextView
+            android:id="@+id/empty_state_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yeniden taramayı deneyin"
+            android:textSize="@dimen/text_body_small"
+            android:textColor="@color/neutral_gray"
+            android:gravity="center" />
+    </LinearLayout>
+</LinearLayout>
